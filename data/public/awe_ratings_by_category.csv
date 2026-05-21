@@ -1,0 +1,13 @@
+final_consensus_category,category_label,rating_n,rating_missing_n,rating_mean,rating_sd,rating_median,rating_min,rating_max
+warmth_care_support,Warmth/care/support,228,0,8.311404,1.645834,8.000000,2.000000,10.000000
+morality_loyalty_integrity,Morality/loyalty/integrity,72,0,9.055556,1.208991,9.500000,4.000000,10.000000
+confidence_strength_resilience,Confidence/strength/resilience,70,1,8.342857,1.521686,9.000000,4.000000,10.000000
+intelligence_wisdom_competence,Intelligence/wisdom/competence,69,0,7.971014,1.644697,8.000000,4.000000,10.000000
+physical_attractiveness_sexuality,Physical attractiveness/sexuality,69,1,8.768116,1.351959,9.000000,5.000000,10.000000
+love_affection_connection,Love/affection/connection,59,0,9.050847,1.746166,10.000000,2.000000,10.000000
+humor_playfulness,Humor/playfulness,52,0,8.230769,1.675842,8.000000,3.000000,10.000000
+positive_personality_affect,Positive personality/affect,51,0,8.450980,1.514117,9.000000,5.000000,10.000000
+other_unclear,Other/unclear,42,0,8.000000,1.794300,8.000000,2.000000,10.000000
+status_resources_ambition_work_ethic,Status/resources/ambition/work ethic,40,0,8.150000,1.888562,8.000000,3.000000,10.000000
+parenting_family_caregiving,Parenting/family/caregiving,31,0,8.806452,1.558190,9.000000,4.000000,10.000000
+creativity_talent_skill,Creativity/talent/skill,25,0,8.200000,1.354006,8.000000,5.000000,10.000000

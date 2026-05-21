@@ -1,0 +1,13 @@
+final_consensus_category,category_label,feature_n,feature_percent,valid_feature_total,excluded_no_majority_n,original_feature_total
+warmth_care_support,Warmth/care/support,228,28.148148,810,5,815
+morality_loyalty_integrity,Morality/loyalty/integrity,72,8.888889,810,5,815
+confidence_strength_resilience,Confidence/strength/resilience,71,8.765432,810,5,815
+physical_attractiveness_sexuality,Physical attractiveness/sexuality,70,8.641975,810,5,815
+intelligence_wisdom_competence,Intelligence/wisdom/competence,69,8.518519,810,5,815
+love_affection_connection,Love/affection/connection,59,7.283951,810,5,815
+humor_playfulness,Humor/playfulness,52,6.419753,810,5,815
+positive_personality_affect,Positive personality/affect,51,6.296296,810,5,815
+other_unclear,Other/unclear,42,5.185185,810,5,815
+status_resources_ambition_work_ethic,Status/resources/ambition/work ethic,40,4.938272,810,5,815
+parenting_family_caregiving,Parenting/family/caregiving,31,3.827160,810,5,815
+creativity_talent_skill,Creativity/talent/skill,25,3.086420,810,5,815

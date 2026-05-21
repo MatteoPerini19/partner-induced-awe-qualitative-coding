@@ -1,0 +1,2 @@
+# The public scripts use only the Python standard library.
+# Local model execution requires Ollama installed separately: https://ollama.com/

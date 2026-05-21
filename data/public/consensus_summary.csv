@@ -1,0 +1,7 @@
+metric,n,percent_of_original
+original_valid_feature_rows,815,100.000000
+all_three_agree,728,89.325153
+two_of_three_majority,82,10.061350
+excluded_no_majority,5,0.613497
+final_consensus_feature_rows,810,99.386503
+final_consensus_participants,288,

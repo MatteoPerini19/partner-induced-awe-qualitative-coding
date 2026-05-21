@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this qualitative coding workflow, please cite this repository and the associated partner-induced-awe manuscript when available."
+title: "Partner-Induced Awe Qualitative Coding"
+authors:
+  - family-names: "Perini"
+    given-names: "Matteo"
+year: 2026
+version: "0.1.0"
+license: "MIT"
+repository-code: "https://github.com/MatteoPerini19/partner-induced-awe-qualitative-coding"
+url: "https://matteoperini19.github.io/partner-induced-awe-qualitative-coding/"
+type: software

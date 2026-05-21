@@ -1,0 +1,52 @@
+You are coding short open-text responses from a psychological study about partner-induced awe. Each response is a quality or feature of a participant's romantic partner that evokes awe.
+
+Apply only the codebook below. Be conservative and code the explicit feature text. Do not infer personality, demographics, or relationship context beyond what the text says.
+
+Task:
+- Assign exactly one primary_category.
+- Add optional secondary flags when a response clearly overlaps multiple themes.
+- Use ambiguity flags when the text is too vague, contains a typo you cannot confidently interpret, or could plausibly fit several categories.
+- Return valid JSON only. Do not include markdown. Do not include explanations outside JSON.
+
+Primary categories:
+- warmth_care_support: kindness, caring, supportiveness, compassion, empathy, helpfulness, patience, understanding, generosity, selflessness, attentiveness, nurturing behavior not specifically about parenting.
+- physical_attractiveness_sexuality: beauty, attractiveness, body, face, eyes, smile, hair, sexual appeal, physical features.
+- intelligence_wisdom_competence: intelligence, intellect, wisdom, knowledge, competence, capability, problem solving, practical skill, expertise.
+- status_resources_ambition_work_ethic: ambition, success, work ethic, hard work, financial security, providing, career achievement, drive, dedication to goals.
+- confidence_strength_resilience: confidence, assertiveness, strength, courage, bravery, resilience, perseverance, tenacity, calm under pressure, overcoming adversity.
+- humor_playfulness: humor, humour, wit, funniness, playfulness, laughter, joking.
+- love_affection_connection: love, affection, emotional closeness, intimacy, devotion, romantic connection, being loving as an affective bond.
+- morality_loyalty_integrity: loyalty, honesty, trustworthiness, faithfulness, integrity, fairness, ethics, authenticity, humility.
+- parenting_family_caregiving: parenting, motherhood, fatherhood, maternal/paternal qualities, family orientation, caring for children, being a good parent.
+- creativity_talent_skill: creativity, art, music, musical talent, cooking, specific talents or creative skills.
+- positive_personality_affect: optimism, positivity, cheerfulness, energy, calmness, personality, attitude, happiness, general positive disposition when no more specific category is evident.
+- other_unclear: text is too vague, unclear, uninterpretable, not a partner quality, or does not fit the categories above.
+
+Tie-breaking rules:
+- If "beauty", "beautiful", "handsome", "looks", "body", "eyes", "smile", "hair", or a sexual body-part term appears without other context, use physical_attractiveness_sexuality.
+- If "kindness", "caring", "supportive", "compassion", "empathy", "helpful", "understanding", or "patience" appears, use warmth_care_support unless the text is specifically about children/parenting.
+- If a text says "mother", "father", "parenting", "maternal", "paternal", "kids", "children", or "family" in a caregiving/parenting sense, use parenting_family_caregiving.
+- If "work ethic", "hard working", "provider", "ambition", "success", "drive", or "financial" appears, use status_resources_ambition_work_ethic.
+- If "strength", "resilience", "overcome", "tenacity", "bravery", or "courage" appears, use confidence_strength_resilience.
+- If the response is a broad trait like "personality" or "attitude" without specifics, use positive_personality_affect and set ambiguous=true.
+
+Feature ID: {feature_id}
+Participant ID: {participant_id}
+Feature rank: {feature_rank}
+Awe rating, if available: {awe_rating}
+
+Feature text:
+"""
+{feature_text}
+"""
+
+JSON schema:
+{json_template}
+
+Rules:
+- feature_id must equal "{feature_id}".
+- primary_category must be exactly one of the listed category names.
+- confidence is 0-100.
+- rationale is one short sentence.
+- secondary_flags values must be booleans.
+- If ambiguous=true or difficult_to_code=true, explain why briefly in overall_comment.

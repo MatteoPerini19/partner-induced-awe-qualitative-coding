@@ -1,0 +1,28 @@
+# System files
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private qualitative inputs containing participant-generated text
+analysis/tables/analysis_H1_qualitative_features_for_coding.csv
+data/private/
+private/
+raw/
+
+# Raw LLM outputs and full model codings can contain participant text or paraphrases
+analysis/llm_qualitative_coding/raw_outputs_*.jsonl
+analysis/llm_qualitative_coding/model_codings_*.csv
+analysis/llm_qualitative_coding/disagreements_*.csv
+analysis/llm_qualitative_coding/three_model_rows_for_adjudication_*.csv
+analysis/llm_qualitative_coding/final_consensus_coded_features_*.csv
+analysis/llm_qualitative_coding/final_excluded_no_majority_features_*.csv
+
+# Raw survey/prolific exports
+data/raw/
+*Qualtrics*.csv
+*Prolific*.csv
+*ResponseId*.csv
