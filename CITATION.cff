@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this qualitative coding workflow, please cite this repository and the associated partner-induced-awe manuscript when available."
-title: "Partner-Induced Awe Qualitative Coding"
+title: "Partner-induced awe qualitative coding with local LLMs"
 authors:
   - family-names: "Perini"
     given-names: "Matteo"

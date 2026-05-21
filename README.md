@@ -1,6 +1,6 @@
-# Partner-Induced Awe Qualitative Coding
+# Partner-induced awe qualitative coding with local LLMs
 
-Reproducible local-LLM consensus coding workflow for open-text descriptions of awe-inspiring romantic-partner qualities.
+Reproducible qualitative coding workflow using local large language models for open-text descriptions of awe-inspiring romantic-partner qualities.
 
 This public repository documents and shares the code, prompt, codebook, model settings, reliability summaries, consensus outputs, and disclosure-safe derived participant-level qualitative data for the partner-induced-awe manuscript. The raw open-text responses are not public because they may contain sensitive or identifying personal information.
 
